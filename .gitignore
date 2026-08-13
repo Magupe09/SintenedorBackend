@@ -1,0 +1,22 @@
+# Entorno virtual (nunca se sube a GitHub)
+.venv/
+venv/
+env/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build / paquetes
+dist/
+build/
+*.egg-info/
+
+# Variables de entorno (secretos)
+.env
+
+# IDE y sistema operativo
+.DS_Store
+.idea/
+.vscode/
